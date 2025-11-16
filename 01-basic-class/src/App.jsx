@@ -1,6 +1,7 @@
 
 import './App.css'
 import Chai from './Chai';
+import Counter from './Counter';
 
 function App() {
 
@@ -8,6 +9,7 @@ function App() {
     <>
       <h1>HELLO || Ratikanta Mohanty</h1>
       <Chai/>
+      <Counter/>
     </>
   )
 }
